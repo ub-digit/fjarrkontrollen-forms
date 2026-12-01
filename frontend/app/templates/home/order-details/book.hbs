@@ -6,6 +6,27 @@
     </div>
   </div>
 </div>
+
+<h3>{{t 'home.orderDetails.book.subHeader1'}}</h3>
+<div class="row">
+  <div class="col-xs-12">
+    <div class="form-group {{if errors.links has-error}}">
+      <label for="isbnInput">{{t 'home.orderDetailsBook.isbn'}}</label>
+      <div class="input-group">
+        {{input type='text' class="form-control" value=applicationController.orderDetailsBook.isbn id="isbnInput"}}
+          <span class="input-group-btn"><button type="submit" {{action 'getBookDetails' applicationController.orderDetailsBook.isbn}} class="btn btn-default {{if isGetBookDetailsButtonEnabled 'enabled' 'disabled'}}">{{t 'home.orderDetails.book.getBookDetailsBtn'}}</button></span>
+      </div>
+    </div>
+  </div>
+</div>
+{{#if error}}
+<div class="row">
+  <div class="col-xs-12">
+    <div class="alert alert-danger" role="alert">{{t 'home.orderDetails.book.getBookDetailsError'}}</div>
+  </div>
+</div> <!-- end row -->
+{{/if}}
+
 <div class="row">
   <div class="col-xs-12">
     <div  class="form-group {{if isTitleValid 'ok' 'has-error'}}">
@@ -20,15 +41,6 @@
     <div  class="form-group {{if isAuthorsValid 'ok' 'has-error'}}">
       <label class="control-label">{{t 'home.orderDetailsBook.authors'}} <i class="fa fa-asterisk mandatory"></i></label>
       {{input type='text' class="form-control" value=applicationController.orderDetailsBook.authors}}
-    </div>
-  </div>
-</div> <!-- end row -->
-
-<div class="row">
-  <div class="col-xs-12">
-    <div class={{"form-group"}}>
-      <label class="control-label">{{t 'home.orderDetailsBook.isbn'}}</label>
-      {{input type='text' class="form-control" value=applicationController.orderDetailsBook.isbn}}
     </div>
   </div>
 </div> <!-- end row -->

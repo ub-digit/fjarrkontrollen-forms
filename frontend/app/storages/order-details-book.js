@@ -11,7 +11,9 @@ Storage.reopenClass({
       publicationYear: null,
       outsideNordics: false,
       notValidAfter: null,
-      comment: null
+      comment: null,
+      resolvedISBN: null,
+      resolvedISBNSource: null
     };
   }
 });

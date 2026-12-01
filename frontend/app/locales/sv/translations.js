@@ -112,6 +112,9 @@ export default {
         book: {
           header: 'Bok',
           price: 'Här beställer du böcker som <strong>inte</strong> finns i Göteborgs universitetsbiblioteks samlingar.<br/>Använd <a target="_blank" href="https://gu-se-primo.hosted.exlibrisgroup.com/primo-explore/search?query=&vid=46GUB_VU1&search_scope=default_scope&sortby=rank&lang=sv_SE">Supersök</a> eller <a target="_blank" href="https://www.ub.gu.se/sv/hitta-material/bocker/aldre-bocker-i-kortkataloger">våra inskannade kortkataloger</a> om du vill beställa böcker från universitetsbibliotekets samlingar.',
+          subHeader1: 'Ange ISBN för att hämta information om boken',
+          getBookDetailsBtn: 'Hämta',
+          getBookDetailsError: 'Hittade ingen bok med angivet ISBN. Fyll i information om boken i formuläret nedan.',
           outsideNordicsHelpText: 'Kostnad 200:- (företag 400:-, gratis för anställda vid Göteborgs universitet)',
         },
         chapter: {

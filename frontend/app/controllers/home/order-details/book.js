@@ -11,4 +11,6 @@ export default OrderDetailsController.extend({
 
   isFormComplete: computed.and('isTitleValid', 'isAuthorsValid'),
 
+  isGetBookDetailsButtonEnabled: computed.notEmpty('applicationController.orderDetailsBook.isbn'),
+
 });

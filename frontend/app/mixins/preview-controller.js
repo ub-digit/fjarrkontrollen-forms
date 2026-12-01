@@ -86,6 +86,8 @@ export default Mixin.create({
           order['order_outside_scandinavia'] = this.get('applicationController.orderDetailsBook.outsideNordics');
           order['issn_isbn'] = this.get('applicationController.orderDetailsBook.isbn');
           order['comments'] = this.get('applicationController.orderDetailsBook.comment');
+          order['article_identifier'] = this.get('applicationController.orderDetailsBook.resolvedISBN');
+          order['article_identifier_source'] = this.get('applicationController.orderDetailsBook.resolvedISBNSource');
           break;
         case 'photocopy_chapter':
           setOrderProperties([

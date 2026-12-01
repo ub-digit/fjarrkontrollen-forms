@@ -113,6 +113,9 @@ export default {
         book: {
           header: 'Book',
           price: 'Use this form to order books that are <strong>not</strong> held by Gothenburg University Library.<br/>Use <a target="_blank" href="https://gu-se-primo.hosted.exlibrisgroup.com/primo-explore/search?search_scope=default_scope&sortby=rank&vid=46GUB_VU1&lang=en_US">Supersearch</a> or our <a target="_blank" href="https://www.ub.gu.se/en/find-resources/books/older-books-in-card-catalogues">scanned card catalogues</a> if you want to to request books from the university library’s collections.',
+          subHeader1: 'Enter ISBN to fetch information about the book',
+          getBookDetailsBtn: 'Fetch',
+          getBookDetailsError: 'Could not find a book with the entered ISBN. Fill in information about the book in the form below.',
           outsideNordicsHelpText: 'Charge: 200 SEK (charge for companies 400 SEK, no charge for employees at the University of Gothenburg)',
         },
         chapter: {
