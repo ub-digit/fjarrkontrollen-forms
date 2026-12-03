@@ -8,6 +8,13 @@
 </div>
 
 <h3>{{t 'home.orderDetails.book.subHeader1'}}</h3>
+{{#if error}}
+<div class="row">
+  <div class="col-xs-12">
+    <div class="alert alert-danger" role="alert">{{t 'home.orderDetails.book.getBookDetailsError'}}</div>
+  </div>
+</div> <!-- end row -->
+{{/if}}
 <div class="row">
   <div class="col-xs-12">
     <div class="form-group {{if errors.links has-error}}">
@@ -19,13 +26,6 @@
     </div>
   </div>
 </div>
-{{#if error}}
-<div class="row">
-  <div class="col-xs-12">
-    <div class="alert alert-danger" role="alert">{{t 'home.orderDetails.book.getBookDetailsError'}}</div>
-  </div>
-</div> <!-- end row -->
-{{/if}}
 
 <div class="row">
   <div class="col-xs-12">
