@@ -1,0 +1,122 @@
+<style>
+  footer {
+    font-size: 16px !important;
+    line-height: 1.5 !important;
+
+    --footer-bg: oklch(0.24 0 0);
+    --footer-fg: oklch(0.98 0 0);
+
+    /* todo: fix height and container height */
+    background-color: var(--footer-bg);
+    color: var(--footer-fg);
+    padding: 4em 0 !important;
+    h3 {
+      font-family: "Open Sans", Arial, sans-serif !important;
+      font-size: 24px !important;
+      font-weight: 900 !important;
+    }
+    address {
+      font-style: italic !important;
+    }
+    a {
+      color: var(--footer-fg);
+      &:visited {
+        color: var(--footer-fg);
+      }
+      &:hover {
+        color: var(--footer-fg);
+      }
+
+      &:active {
+        color: var(--footer-fg);
+      }
+      &:focus-visible {
+        outline: 2px solid var(--footer-fg);
+        outline-offset: 2px;
+      }
+      &:focus {
+        color: var(--footer-fg);
+      }
+    }
+
+    .footer-content-wrapper {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      text-align: center;
+      gap: 1em;
+      @media (min-width: 48em) {
+        flex-direction: row;
+        align-items: flex-start;
+        justify-content: space-between;
+        .footer-logo {
+          align-self: center;
+        }
+      }
+      .footer-logo {
+        width: 7.375em;
+        height: 5.875em;
+        img {
+          width: 100%;
+        }
+      }
+
+      .footer-info,
+      .footer-links {
+        display: flex;
+        flex-direction: column;
+        gap: 0.8em;
+        h3 {
+          margin-top: 1em;
+          margin-bottom: 0.5em;
+          font-size: 1.5em;
+        }
+      }
+      .footer-links {
+        ul {
+          list-style: none;
+          padding: 0;
+          margin: 0;
+          li {
+            margin: 0.25em 0;
+          }
+        }
+      }
+    }
+  }
+</style>
+
+<footer>
+  <div class="container">
+    <div class="footer-content-wrapper">
+      <section class="footer-logo"><a href="https://www.gu.se/"><img
+            src="/img/logo/en/5068_LO_GU_cen2rNEG.png"
+            alt="University of Gothenburg logotype"
+          /></a></section>
+      <section class="footer-info">
+        <h3>Contact</h3>
+        <address>University Library of Gothenburg
+          <br />
+          Box 607
+          <br />
+          SE 405 30 Gothenburg
+        </address>
+        <div>Switchboard: 031-786 00 00</div>
+        <div>Organization number: 202100-3153</div>
+      </section>
+      <section class="footer-links">
+        <h3>Shortcuts</h3>
+        <ul>
+          <li><a href="https://www.ub.gu.se/en/">Library website</a></li>
+          <li><a
+              href="https://www.ub.gu.se/en/about-us/contact/contact-us"
+            >Contact us</a></li>
+          <li><a
+              href="https://www.ub.gu.se/en/about-the-website/accessibility-report"
+            >Accessibility statement</a>
+          </li>
+        </ul>
+      </section>
+    </div>
+  </div>
+</footer>

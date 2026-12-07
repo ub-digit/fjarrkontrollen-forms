@@ -9,20 +9,27 @@
       <div class="col-xs-12">
         <div class="logo {{i18n.locale}}">
           <a href="http://www.gu.se">
-            <img class="visible-print-block" src={{t 'home.headers.logoPrintUrl'}}/>
+            <img
+              class="visible-print-block"
+              src={{t "home.headers.logoPrintUrl"}}
+            />
           </a>
         </div>
         <div class="headers">
           <div class="level1">
-            <a href="http://www.ub.gu.se">{{t 'home.headers.level1'}}</a>
+            <a href="http://www.ub.gu.se">{{t "home.headers.level1"}}</a>
           </div>
           <div class="level2">
-            <a href="/">{{t 'home.headers.level2'}}</a>
+            <a href="/">{{t "home.headers.level2"}}</a>
           </div>
         </div>
         <div class="gu-header-links pull-right hidden-print">
           <ul>
-            <li><a href="javascript:void();" title={{t 'home.headers.langTitle'}}  {{action 'toggleLang'}}>{{t 'home.headers.langLink'}}</a></li>
+            <li><a
+                href="javascript:void();"
+                title={{t "home.headers.langTitle"}}
+                {{action "toggleLang"}}
+              >{{t "home.headers.langLink"}}</a></li>
           </ul>
         </div>
       </div>
@@ -34,12 +41,10 @@
   {{outlet}}
 </div>
 
-<div class="gu-footer">
-  <div class="container">
-    <div class="row">
-      <div class="col-xs-12">
-        <p>{{{t 'home.footer.content'}}}</p>
-      </div>
-    </div>
-  </div>
+<div class="footer-wrapper">
+  {{#if (eq i18n.locale "sv")}}
+    {{partial "partials/-footer-sv"}}
+  {{else}}
+    {{partial "partials/-footer-en"}}
+  {{/if}}
 </div>
