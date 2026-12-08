@@ -134,11 +134,14 @@ select.form-control {
       padding: 5px 0;
       font-size: 13px;
       counter-increment: step-counter;
+      display: flex;
+      align-items: center;
 
       &:before {
         content: counter(step-counter) ". ";
         font-weight: bold;
         margin-right: 5px;
+        flex-shrink: 0;
       }
 
       @media (min-width: @screen-sm-min) {
