@@ -136,17 +136,18 @@ select.form-control {
       counter-increment: step-counter;
       display: flex;
       align-items: center;
-      gap: 5px;
-
-      &:before {
-        content: counter(step-counter) ".";
-        font-weight: bold;
-        flex-shrink: 0;
-      }
+      gap: 0;
 
       .step-content {
         display: flex;
         align-items: center;
+        gap: 5px;
+
+        &:before {
+          content: counter(step-counter) ".";
+          font-weight: bold;
+          flex-shrink: 0;
+        }
       }
 
       @media (min-width: @screen-sm-min) {
@@ -176,10 +177,15 @@ select.form-control {
       }
 
       &.active {
-        span {
-          color: #fff;
+        .step-content {
           background-color: @brand-primary;
           border-radius: 4px;
+          padding: 6px;
+        }
+
+        span {
+          color: #fff;
+          padding: 0;
         }
       }
     }
