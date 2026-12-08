@@ -136,12 +136,14 @@ select.form-control {
       counter-increment: step-counter;
       display: flex;
       align-items: center;
+      gap: 0;
 
       &:before {
         content: counter(step-counter) ". ";
         font-weight: bold;
         margin-right: 5px;
         flex-shrink: 0;
+        line-height: 1;
       }
 
       @media (min-width: @screen-sm-min) {
@@ -167,6 +169,8 @@ select.form-control {
 
       span {
         padding: 6px;
+        line-height: 1;
+        display: inline;
       }
 
       &.active {
