@@ -144,9 +144,15 @@ select.form-control {
         gap: 5px;
 
         &:before {
-          content: counter(step-counter) ".";
+          content: counter(step-counter);
           font-weight: bold;
           flex-shrink: 0;
+          display: inline-flex;
+          align-items: center;
+          justify-content: center;
+          width: 24px;
+          height: 24px;
+          border-radius: 50%;
         }
       }
 
@@ -178,14 +184,14 @@ select.form-control {
 
       &.active {
         .step-content {
-          background-color: @brand-primary;
-          border-radius: 4px;
-          padding: 6px;
+          &:before {
+            background-color: @brand-primary;
+            color: #fff;
+          }
         }
 
         span {
-          color: #fff;
-          padding: 0;
+          color: @brand-primary;
         }
       }
     }
