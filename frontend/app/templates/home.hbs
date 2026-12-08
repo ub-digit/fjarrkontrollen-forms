@@ -1,23 +1,37 @@
 <div class="row">
   <div class="col-xs-12 col-md-10 col-md-offset-1 col-lg-8 col-lg-offset-2">
-    <h1>{{t 'home.headers.mainHeader'}}</h1>
+    <h1>{{t "home.headers.mainHeader"}}</h1>
   </div>
 </div>
 <div class="row">
-  <div class="col-xs-12 col-md-10 col-md-offset-1 col-lg-8 col-lg-offset-2 step-indicator disabled">
+  <div
+    class="col-xs-12 col-md-12 col-lg-10 col-lg-offset-1 step-indicator disabled"
+  >
     <ol>
       {{#unless applicationController.isSFX}}
-        {{#link-to 'home.order-type' disabled=true tagName='li'}}<div class="step-content"><span>{{t 'home.orderType.header'}}</span></div>{{/link-to}}
+        {{#link-to "home.order-type" disabled=true tagName="li"}}<div
+            class="step-content"
+          ><span>{{t "home.orderType.header"}}</span></div>{{/link-to}}
       {{/unless}}
       {{#if auth.required}}
-        {{#link-to 'home.login' disabled=true tagName='li'}}<div class="step-content"><span>{{t 'home.login.header'}}</span></div>{{/link-to}}
+        {{#link-to "home.login" disabled=true tagName="li"}}<div
+            class="step-content"
+          ><span>{{t "home.login.header"}}</span></div>{{/link-to}}
       {{/if}}
       {{#unless applicationController.isSFX}}
-        {{#link-to 'home.order-details' disabled=true tagName='li'}}<div class="step-content"><span>{{t 'home.orderDetails.header'}}</span></div>{{/link-to}}
+        {{#link-to "home.order-details" disabled=true tagName="li"}}<div
+            class="step-content"
+          ><span>{{t "home.orderDetails.header"}}</span></div>{{/link-to}}
       {{/unless}}
-      {{#link-to 'home.customer-details' disabled=true tagName='li'}}<div class="step-content"><span>{{t 'home.customerDetails.header'}}</span></div>{{/link-to}}
-      {{#link-to 'home.summary' disabled=true tagName='li'}}<div class="step-content"><span>{{t 'home.summary.header'}}</span></div>{{/link-to}}
-      {{#link-to 'home.confirmation' disabled=true tagName='li'}}<div class="step-content"><span>{{t 'home.confirmation.header'}}</span></div>{{/link-to}}
+      {{#link-to "home.customer-details" disabled=true tagName="li"}}<div
+          class="step-content"
+        ><span>{{t "home.customerDetails.header"}}</span></div>{{/link-to}}
+      {{#link-to "home.summary" disabled=true tagName="li"}}<div
+          class="step-content"
+        ><span>{{t "home.summary.header"}}</span></div>{{/link-to}}
+      {{#link-to "home.confirmation" disabled=true tagName="li"}}<div
+          class="step-content"
+        ><span>{{t "home.confirmation.header"}}</span></div>{{/link-to}}
     </ol>
   </div>
   <div class="col-xs-12 col-md-10 col-md-offset-1 col-lg-8 col-lg-offset-2">
