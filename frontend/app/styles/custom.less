@@ -117,31 +117,52 @@ select.form-control {
   margin-bottom: 20px;
 
   ol {
-    list-style-type: decimal;
+    list-style-type: none;
     list-style-position: inside;
     padding: 0;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+
+    @media (min-width: @screen-sm-min) {
+      flex-direction: row;
+      align-items: center;
+      gap: 0;
+    }
+
     li {
+      margin-right: 0;
+      padding: 5px 0;
+      font-size: 13px;
+      display: flex;
+      align-items: center;
+      gap: 10px;
+
       @media (min-width: @screen-sm-min) {
-        float: left;
+        margin-right: 0;
         padding: 0;
         list-style: none;
+
         &:after {
           content: "\f054";
           font-family: "FontAwesome";
-          margin-left: 15px;
+          margin-left: 10px;
+          margin-right: 10px;
+          display: inline;
         }
+
         &:last-child {
           &:after {
             content: none;
+            margin: 0;
           }
         }
       }
-      margin-right: 15px;
-      padding: 5px 0;
-      font-size: 13px;
+
       span {
         padding: 6px;
       }
+
       &.active {
         span {
           color: #fff;
@@ -151,6 +172,7 @@ select.form-control {
       }
     }
   }
+
   a {
     color: @gray-light;
     &.active {
