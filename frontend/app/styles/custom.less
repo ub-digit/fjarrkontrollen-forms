@@ -143,6 +143,11 @@ select.form-control {
         align-items: center;
         gap: 5px;
 
+        &:after {
+          content: "›";
+          margin-left: 1rem;
+        }
+
         &:before {
           content: counter(step-counter);
           font-weight: bold;
@@ -154,6 +159,15 @@ select.form-control {
           height: 24px;
           border-radius: 50%;
           border: 1px solid #ccc;
+        }
+      }
+
+      &:last-child {
+        .step-content {
+          &:after {
+            content: none;
+            margin: 0;
+          }
         }
       }
 
