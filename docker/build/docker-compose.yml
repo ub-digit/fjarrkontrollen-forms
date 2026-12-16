@@ -1,6 +1,7 @@
-version: '3.7'
+version: "3.7"
 services:
   frontend:
+    platform: linux/amd64
     image: docker.ub.gu.se/fjarrkontrollen-forms-frontend:${GIT_REVISION}
     platform: linux/amd64
     build:
@@ -10,6 +11,7 @@ services:
         - GIT_REPO_URL=${GIT_REPO_URL}
         - GIT_REVISION=${GIT_REVISION}
   backend:
+    platform: linux/amd64
     image: docker.ub.gu.se/fjarrkontrollen-forms-backend:${GIT_REVISION}
     platform: linux/amd64
     build:
@@ -19,6 +21,7 @@ services:
         - GIT_REPO_URL=${GIT_REPO_URL}
         - GIT_REVISION=${GIT_REVISION}
   postgres:
+    platform: linux/amd64
     image: docker.ub.gu.se/fjarrkontrollen-forms-postgres:${GIT_REVISION}
     platform: linux/amd64
     build:
