@@ -3,7 +3,6 @@ services:
   frontend:
     platform: linux/amd64
     image: docker.ub.gu.se/fjarrkontrollen-forms-frontend:${GIT_REVISION}
-    platform: linux/amd64
     build:
       context: ./frontend
       no_cache: true
@@ -13,7 +12,6 @@ services:
   backend:
     platform: linux/amd64
     image: docker.ub.gu.se/fjarrkontrollen-forms-backend:${GIT_REVISION}
-    platform: linux/amd64
     build:
       context: ./backend
       no_cache: true
@@ -23,7 +21,6 @@ services:
   postgres:
     platform: linux/amd64
     image: docker.ub.gu.se/fjarrkontrollen-forms-postgres:${GIT_REVISION}
-    platform: linux/amd64
     build:
       context: ./postgres
       no_cache: true
